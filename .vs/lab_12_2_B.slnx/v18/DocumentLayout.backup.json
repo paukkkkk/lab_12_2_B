@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\laptop\\source\\repos\\lab_12_2_B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6851ED5D-0FAD-424E-B067-1606DB66F02B}|lab_12_2_B\\lab_12_2_B.vcxproj|C:\\Users\\laptop\\source\\repos\\lab_12_2_B\\lab_12_2_B\\lab_12_2_B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6851ED5D-0FAD-424E-B067-1606DB66F02B}|lab_12_2_B\\lab_12_2_B.vcxproj|solutionrelative:lab_12_2_B\\lab_12_2_B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABF486F4-6790-B93F-C302-157A921D1141}|UnitTest_lab_12_2_B\\UnitTest_lab_12_2_B.vcxproj|C:\\Users\\laptop\\source\\repos\\lab_12_2_B\\UnitTest_lab_12_2_B\\UnitTest_lab_12_2_B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{ABF486F4-6790-B93F-C302-157A921D1141}|UnitTest_lab_12_2_B\\UnitTest_lab_12_2_B.vcxproj|solutionrelative:UnitTest_lab_12_2_B\\UnitTest_lab_12_2_B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{be4d7042-ba3f-11d2-840e-00c04f9902c1}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest_lab_12_2_B.cpp",
+              "DocumentMoniker": "C:\\Users\\laptop\\source\\repos\\lab_12_2_B\\UnitTest_lab_12_2_B\\UnitTest_lab_12_2_B.cpp",
+              "RelativeDocumentMoniker": "UnitTest_lab_12_2_B\\UnitTest_lab_12_2_B.cpp",
+              "ToolTip": "C:\\Users\\laptop\\source\\repos\\lab_12_2_B\\UnitTest_lab_12_2_B\\UnitTest_lab_12_2_B.cpp",
+              "RelativeToolTip": "UnitTest_lab_12_2_B\\UnitTest_lab_12_2_B.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-08T20:07:24.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab_12_2_B.cpp",
+              "DocumentMoniker": "C:\\Users\\laptop\\source\\repos\\lab_12_2_B\\lab_12_2_B\\lab_12_2_B.cpp",
+              "RelativeDocumentMoniker": "lab_12_2_B\\lab_12_2_B.cpp",
+              "ToolTip": "C:\\Users\\laptop\\source\\repos\\lab_12_2_B\\lab_12_2_B\\lab_12_2_B.cpp",
+              "RelativeToolTip": "lab_12_2_B\\lab_12_2_B.cpp",
+              "ViewState": "AgIAAG4BAAAAAAAAAAAqwIIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-08T19:47:36.446Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
